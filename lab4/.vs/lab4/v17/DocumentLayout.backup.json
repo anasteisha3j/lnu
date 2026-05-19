@@ -1,0 +1,233 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F460C5-EFCA-47A3-90EC-0BB76E8A397D}|lab4\\lab4.csproj|d:\\university\\4 grade\\2 term\\ostasp\\lab4\\lab4\\lab4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F460C5-EFCA-47A3-90EC-0BB76E8A397D}|lab4\\lab4.csproj|solutionrelative:lab4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F460C5-EFCA-47A3-90EC-0BB76E8A397D}|lab4\\lab4.csproj|d:\\university\\4 grade\\2 term\\ostasp\\lab4\\lab4\\lab4\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A6F460C5-EFCA-47A3-90EC-0BB76E8A397D}|lab4\\lab4.csproj|solutionrelative:lab4\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F460C5-EFCA-47A3-90EC-0BB76E8A397D}|lab4\\lab4.csproj|d:\\university\\4 grade\\2 term\\ostasp\\lab4\\lab4\\lab4\\lab4.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A6F460C5-EFCA-47A3-90EC-0BB76E8A397D}|lab4\\lab4.csproj|solutionrelative:lab4\\lab4.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F460C5-EFCA-47A3-90EC-0BB76E8A397D}|lab4\\lab4.csproj|d:\\university\\4 grade\\2 term\\ostasp\\lab4\\lab4\\lab4\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F460C5-EFCA-47A3-90EC-0BB76E8A397D}|lab4\\lab4.csproj|solutionrelative:lab4\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F460C5-EFCA-47A3-90EC-0BB76E8A397D}|lab4\\lab4.csproj|d:\\university\\4 grade\\2 term\\ostasp\\lab4\\lab4\\lab4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A6F460C5-EFCA-47A3-90EC-0BB76E8A397D}|lab4\\lab4.csproj|solutionrelative:lab4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F460C5-EFCA-47A3-90EC-0BB76E8A397D}|lab4\\lab4.csproj|d:\\university\\4 grade\\2 term\\ostasp\\lab4\\lab4\\lab4\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F460C5-EFCA-47A3-90EC-0BB76E8A397D}|lab4\\lab4.csproj|solutionrelative:lab4\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F460C5-EFCA-47A3-90EC-0BB76E8A397D}|lab4\\lab4.csproj|d:\\university\\4 grade\\2 term\\ostasp\\lab4\\lab4\\lab4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F460C5-EFCA-47A3-90EC-0BB76E8A397D}|lab4\\lab4.csproj|solutionrelative:lab4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\lab4\\Form1.cs",
+              "RelativeDocumentMoniker": "lab4\\Form1.cs",
+              "ToolTip": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\lab4\\Form1.cs",
+              "RelativeToolTip": "lab4\\Form1.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAD4v0wAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T09:08:10.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\lab4\\Form1.resx",
+              "RelativeDocumentMoniker": "lab4\\Form1.resx",
+              "ToolTip": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\lab4\\Form1.resx",
+              "RelativeToolTip": "lab4\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-03-07T09:08:07.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "lab4",
+              "DocumentMoniker": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\lab4\\lab4.csproj",
+              "RelativeDocumentMoniker": "lab4\\lab4.csproj",
+              "ToolTip": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\lab4\\lab4.csproj",
+              "RelativeToolTip": "lab4\\lab4.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-07T09:07:57.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\lab4\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "lab4\\Form1.Designer.cs",
+              "ToolTip": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\lab4\\Form1.Designer.cs",
+              "RelativeToolTip": "lab4\\Form1.Designer.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAswIgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T09:07:47.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\lab4\\Form1.cs",
+              "RelativeDocumentMoniker": "lab4\\Form1.cs",
+              "ToolTip": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\lab4\\Form1.cs [Design]",
+              "RelativeToolTip": "lab4\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T09:07:42.302Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\lab4\\Program.cs",
+              "RelativeDocumentMoniker": "lab4\\Program.cs",
+              "ToolTip": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\lab4\\Program.cs",
+              "RelativeToolTip": "lab4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T09:07:40.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\lab4\\Settings.cs",
+              "RelativeDocumentMoniker": "lab4\\Settings.cs",
+              "ToolTip": "D:\\University\\4 grade\\2 term\\OsTaSp\\lab4\\lab4\\lab4\\Settings.cs",
+              "RelativeToolTip": "lab4\\Settings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T09:07:27.051Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 45,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 330,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

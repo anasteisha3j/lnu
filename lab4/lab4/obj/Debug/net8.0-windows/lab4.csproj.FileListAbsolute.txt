@@ -1,0 +1,16 @@
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\bin\Debug\net8.0-windows\lab4.exe
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\bin\Debug\net8.0-windows\lab4.deps.json
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\bin\Debug\net8.0-windows\lab4.runtimeconfig.json
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\bin\Debug\net8.0-windows\lab4.dll
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\bin\Debug\net8.0-windows\lab4.pdb
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\obj\Debug\net8.0-windows\SimASM.Form1.resources
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\obj\Debug\net8.0-windows\lab4.csproj.GenerateResource.cache
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\obj\Debug\net8.0-windows\lab4.GeneratedMSBuildEditorConfig.editorconfig
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\obj\Debug\net8.0-windows\lab4.AssemblyInfoInputs.cache
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\obj\Debug\net8.0-windows\lab4.AssemblyInfo.cs
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\obj\Debug\net8.0-windows\lab4.csproj.CoreCompileInputs.cache
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\obj\Debug\net8.0-windows\lab4.dll
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\obj\Debug\net8.0-windows\refint\lab4.dll
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\obj\Debug\net8.0-windows\lab4.pdb
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\obj\Debug\net8.0-windows\lab4.genruntimeconfig.cache
+D:\University\4 grade\2 term\OsTaSp\lab4\lab4\lab4\obj\Debug\net8.0-windows\ref\lab4.dll

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Items>
+	<Item>
+		<WorkerId>999</WorkerId>
+		<Hours>4</Hours>
+		<DevicId>7654</DevicId>
+		<Amount>2</Amount>
+	</Item>
+	<Item>
+		<WorkerId>666</WorkerId>
+		<Hours>2</Hours>
+		<DevicId>1234</DevicId>
+		<Amount>3</Amount>
+	</Item>
+	<Item>
+		<WorkerId>999</WorkerId>
+		<Hours>2</Hours>
+		<DevicId>3456</DevicId>
+		<Amount>6</Amount>
+	</Item>
+</Items>

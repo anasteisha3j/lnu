@@ -1,0 +1,16 @@
+D:\another\bin\Debug\net8.0\another.exe
+D:\another\bin\Debug\net8.0\another.deps.json
+D:\another\bin\Debug\net8.0\another.runtimeconfig.json
+D:\another\bin\Debug\net8.0\another.dll
+D:\another\bin\Debug\net8.0\another.pdb
+D:\another\obj\Debug\net8.0\another.GeneratedMSBuildEditorConfig.editorconfig
+D:\another\obj\Debug\net8.0\another.AssemblyInfoInputs.cache
+D:\another\obj\Debug\net8.0\another.AssemblyInfo.cs
+D:\another\obj\Debug\net8.0\another.csproj.CoreCompileInputs.cache
+D:\another\obj\Debug\net8.0\another.dll
+D:\another\obj\Debug\net8.0\refint\another.dll
+D:\another\obj\Debug\net8.0\another.pdb
+D:\another\obj\Debug\net8.0\another.genruntimeconfig.cache
+D:\another\obj\Debug\net8.0\ref\another.dll
+D:\another\bin\Debug\net8.0\input\naryad1.xml
+D:\another\bin\Debug\net8.0\input\naryad2.xml

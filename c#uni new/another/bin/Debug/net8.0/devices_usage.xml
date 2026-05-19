@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Devices>
+  <Device Name="PC" TotalAmount="11" />
+  <Device Name="Fridge" TotalAmount="6" />
+  <Device Name="Phone" TotalAmount="2" />
+</Devices>
